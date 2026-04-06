@@ -1,0 +1,98 @@
+.profile-edit-main {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  padding: 2rem 1rem;
+}
+
+.edit-container {
+  max-width: 500px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 24px;
+  padding: 3rem 2.5rem;
+  box-shadow: 0 25px 50px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.edit-subtitle {
+  color: #6c757d;
+  margin-bottom: 2.5rem;
+  font-size: 1.1rem;
+}
+
+.photo-preview img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 6px solid #f8f9fa;
+  margin: 0 auto 2rem;
+  display: block;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+.upload-btn {
+  display: inline-block;
+  padding: 1.2rem 2.5rem;
+  background: linear-gradient(135deg, #1e1e2f, #202072);
+  color: white;
+  border-radius: 50px;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 1rem;
+  transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94); /* Fixed: Use cubic-bezier for smooth easing */
+  box-shadow: 0 8px 25px rgba(52,152,219,0.4);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  position: relative;
+  overflow: hidden;
+}
+
+.upload-btn:hover:not(:disabled) {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 35px rgba(52,152,219,0.6);
+}
+
+.upload-btn input {
+  display: none;
+}
+
+.upload-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  transform: none !important;
+}
+
+.upload-btn:disabled:hover {
+  transform: none !important;
+  box-shadow: 0 8px 25px rgba(52,152,219,0.4);
+}
+
+.edit-actions {
+  margin-top: 2rem;
+}
+
+.btn-back {
+  width: 100%;
+  padding: 1rem;
+  background: #6c757d;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease; /* Fixed: Added consistent transition */
+}
+
+.btn-back:hover:not(:disabled) {
+  background: #5a6268;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(108,117,125,0.4);
+}
+
+.btn-back:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+
